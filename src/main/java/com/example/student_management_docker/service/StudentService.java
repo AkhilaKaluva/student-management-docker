@@ -1,8 +1,8 @@
-package com.example.student_management_task3.service;
+package com.example.student_management_docker.service;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import com.example.student_management_task3.model.Student;
-import com.example.student_management_task3.repo.StudentRepo;
+import com.example.student_management_docker.model.Student;
+import com.example.student_management_docker.repo.StudentRepo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

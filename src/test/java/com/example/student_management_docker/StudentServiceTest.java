@@ -1,7 +1,7 @@
-package com.example.student_management_task3;
-import com.example.student_management_task3.model.Student;
-import com.example.student_management_task3.repo.StudentRepo;
-import com.example.student_management_task3.service.StudentService;
+package com.example.student_management_docker;
+import com.example.student_management_docker.model.Student;
+import com.example.student_management_docker.repo.StudentRepo;
+import com.example.student_management_docker.service.StudentService;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

@@ -1,8 +1,8 @@
-package com.example.student_management_task3.controller;
+package com.example.student_management_docker.controller;
 
-import com.example.student_management_task3.dto.StudentDTO;
-import com.example.student_management_task3.model.Student;
-import com.example.student_management_task3.service.StudentService;
+import com.example.student_management_docker.dto.StudentDTO;
+import com.example.student_management_docker.model.Student;
+import com.example.student_management_docker.service.StudentService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

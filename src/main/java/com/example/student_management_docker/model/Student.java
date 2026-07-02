@@ -1,4 +1,4 @@
-package com.example.student_management_task3.model;
+package com.example.student_management_docker.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

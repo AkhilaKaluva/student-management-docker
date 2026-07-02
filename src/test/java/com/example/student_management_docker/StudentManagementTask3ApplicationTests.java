@@ -1,4 +1,4 @@
-package com.example.student_management_task3;
+package com.example.student_management_docker;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
